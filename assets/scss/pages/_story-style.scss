@@ -1,0 +1,352 @@
+@import "/assets/scss/all.scss";
+
+/*顏色*/
+:root{
+	--primary-400: #57A203;
+	--primary-100: #F5FEE7;
+	--neutral-0: #ffffff;
+	--neutral-100: #f8f9fa;
+	--neutral-300: #dee2e6;	
+	--neutral-600: #6c757d;	
+	--neutral-900: #212529;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.bg-primary-100{
+	background-color: $primary-100;
+
+}
+
+.bg-neutral-100{
+	background-color: $neutral-100;
+
+}
+
+.text-white{
+	color: $neutral-0;
+}
+
+.text-neutral-400 {
+	color: $primary-400
+}
+
+.text-neutral-600 {
+	color: $neutral-600
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -12px;
+  margin-right: -12px;
+}
+
+.wrap{
+	max-width: 876px;
+	margin: 0 auto;
+	margin-right: 12px;
+    margin-left: 12px;
+	justify-items: center;
+
+}
+
+
+/* 標籤基本樣式 */
+/* 標籤(讓CSS設定的寬度屬性等於元素在畫面顯示的寬度))*/
+
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+
+
+/*文字顏色通用樣式*/
+.text-primary-400{
+	color: $primary-400;
+}
+
+
+
+
+/*通常是8的倍數*/
+.py-64 {
+	padding-top: 64px;
+	padding-bottom: 64px;
+}
+
+.py-8 {
+	padding-bottom: 8px;
+	padding-top: 8px;
+}
+
+.py-24 {
+	padding-top: 24px;
+	padding-bottom: 24px;
+}
+
+.mb-48 {
+	margin-bottom: 48px;
+}
+
+.p-32{
+	padding: 32px;
+}
+
+.mb-12{
+	margin-bottom: 12px;
+}
+
+.mb-24{
+	margin-bottom: 24px;
+}
+
+.mb-16{
+	margin-bottom: 16px;
+}
+
+.mb-4{
+	margin-bottom: 4px;
+}
+
+/*page*/
+
+
+.eng-title{
+	font-size: 28px;
+	padding-top: 16px;
+}
+
+
+/*要算數學*/
+.header {
+	background-image: url("/assets/images/hero.png") ;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-color: $primary-400;	
+	padding: 152px 0; /*期望400，400-248*/
+	text-align: center;
+	
+
+}
+
+
+
+
+.quote{
+	border-radius: 12px;
+	text-align: center;
+  	word-break: break-word;     /* ⛳ 加強保險（針對中英文） */
+  	max-width: 100%;            /* 避免在 flex 裡超過容器寬度 */
+  	box-sizing: border-box;     /* 確保 padding 不會撐爆 */
+}
+
+@media(max-width: 768px){
+	.quote{
+		text-align: left;
+		max-width: 100%;
+	}
+	.header{
+		padding: 87px 0;
+		background-image: url("/assets/images/hero-sm.png");
+ 	}
+	.p-md-24{
+		padding: 24px;
+	}
+	.me-md-40{
+		margin-right: 40px;
+}
+
+
+}
+
+/* 📱 手機寬度：縮小內部 padding */
+@media (max-width: 576px) {
+  .p-sm-16 {
+    padding: 16px;
+  }
+  .mb-md-32 {
+	margin: 32px;
+  }
+
+  .about-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+  
+.me-sm-16{
+margin-right: 16px;
+}
+.me-sm-40{
+	margin-right: 0px;
+}
+
+
+.px-sm-12{
+	padding-right: 12px;
+	padding-left: 12px;
+}
+  footer ul li {
+    margin-bottom: 12px;
+  }
+
+ .flex-md-row{
+ flex-direction: column
+ }
+
+
+ .justify-between
+{
+	justify-items: flex-start;
+} 
+
+}
+
+
+
+
+
+/*要算數學*/
+.intro-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+  display: block;
+
+}
+
+
+
+
+a .title{
+	text-decoration-line: underline;
+	color: $primary-400;
+	text-underline-offset: 4px;
+	display: inline;
+
+}
+
+.mg-64{
+	margin: 64px;
+}
+
+.pb-24{
+	font-size: 24px;
+	font-weight: Bold;
+	padding-bottom: 24px;
+}
+
+.pb-16{
+	padding-bottom: 16px;
+}
+
+.pb-48{
+	padding-bottom: 48px;
+
+}
+
+.pb-64{
+	padding-bottom: 64px;
+}
+
+footer{
+	display: inline;
+	background-color: blue;
+}
+
+.brand-title{
+	font-weight: bold;
+	font-size: 24px;
+	color: $primary-400;
+
+}
+
+
+.pd-16{
+	padding-bottom: 16px;
+}
+
+
+.pt-48{
+	padding-top: 48px;
+}
+
+.section-lined {
+	border-bottom: 1px solid $neutral-300;
+	padding-bottom: 48px;
+}
+
+.border-b{	
+	border-bottom: 1px solid $neutral-300;
+}
+
+
+.history-desc{
+	border-left: 1px solid $neutral-900; 
+	padding-left: 8px;
+}
+
+
+.history-list{
+	list-style-type: disc;
+	padding-left: 24px;
+
+}
+
+
+
+.pe-8{
+	padding-right: 8px;
+}
+
+
+
+
+.concept-item{
+	padding-left: 12px;
+	border-left: 3px solid $neutral-300;
+}
+
+
+/*使用icon的class名稱來做設定*/
+/*vertical-align: bottom;   ICON的文字對其-底部對其*/
+.bi-arrow-up-right {
+	color: $primary-400;
+	padding-right: 8px;
+}
+
+
+footer {
+	text-align: center;
+	justify-content: center;    
+	background-color: $neutral-100;
+	font-size: 14px;
+	color: #6C757D;
+}
+
+/* 桌機尺寸才加 margin 推出去 */
+
+@media (min-width: 768px) {
+  .intro-img {
+    max-width: calc(100% + 80px);
+    margin-left: -40px;
+    margin-right: -40px;
+  }
+
+
+	.me-md-40{
+		margin-right: 40px;
+	}
+
+}
